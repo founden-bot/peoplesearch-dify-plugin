@@ -1,0 +1,31 @@
+identity:
+  author: founden-bot
+  name: peoplesearch
+  label:
+    en_US: PeopleSearch.im
+  description:
+    en_US: B2B people search, LinkedIn enrichment, and live SMTP-verified work email lookups.
+  icon: icon.png
+  tags:
+    - search
+    - business
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: PeopleSearch.im API Key
+    placeholder:
+      en_US: sk_sift_...
+    help:
+      en_US: Create an API key at peoplesearch.im/developers#api-keys. New accounts include 10 free credits.
+    url: https://peoplesearch.im/developers#api-keys
+tools:
+  - tools/find_people.yaml
+  - tools/find_work_email.yaml
+  - tools/find_linkedin_email.yaml
+  - tools/verify_email.yaml
+  - tools/lookup_company.yaml
+extra:
+  python:
+    source: provider/peoplesearch.py

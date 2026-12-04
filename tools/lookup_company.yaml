@@ -1,0 +1,24 @@
+identity:
+  name: lookup_company
+  author: founden-bot
+  label:
+    en_US: Lookup Company
+description:
+  human:
+    en_US: Retrieve structured firmographics (industry, size, website, headquarters) from a LinkedIn company URL.
+  llm: >-
+    Enrich a company from its LinkedIn company page URL and return structured firmographics
+    including name, website, industry, employee count, and headquarters. Costs 1 credit (refunded if not found).
+parameters:
+  - name: url
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: LinkedIn company URL
+    human_description:
+      en_US: Full LinkedIn company URL (e.g. https://www.linkedin.com/company/stripe).
+    llm_description: Full LinkedIn company page URL such as https://www.linkedin.com/company/stripe.
+extra:
+  python:
+    source: tools/lookup_company.py

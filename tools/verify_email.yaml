@@ -1,0 +1,24 @@
+identity:
+  name: verify_email
+  author: founden-bot
+  label:
+    en_US: Verify Email
+description:
+  human:
+    en_US: Check whether an email address is deliverable before sending.
+  llm: >-
+    Verify an email address via live MX and SMTP checks to see whether it is deliverable,
+    undeliverable, risky, or unknown. Costs 1 credit (refunded if no verdict is returned).
+parameters:
+  - name: email
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Email address
+    human_description:
+      en_US: Email address to verify.
+    llm_description: The email address to verify for deliverability.
+extra:
+  python:
+    source: tools/verify_email.py

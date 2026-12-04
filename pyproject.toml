@@ -1,0 +1,9 @@
+[project]
+name = "peoplesearch"
+version = "0.1.0"
+description = "PeopleSearch.im B2B people search, LinkedIn enrichment, and verified work email finder plugin for Dify."
+requires-python = ">=3.12"
+dependencies = [
+    "dify_plugin==0.11.1",
+    "httpx==0.28.1",
+]

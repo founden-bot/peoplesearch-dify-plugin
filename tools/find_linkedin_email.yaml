@@ -1,0 +1,24 @@
+identity:
+  name: find_linkedin_email
+  author: founden-bot
+  label:
+    en_US: Find Email from LinkedIn
+description:
+  human:
+    en_US: Find a person's verified work email and current role from their LinkedIn profile URL.
+  llm: >-
+    Turn a LinkedIn profile URL into the person's current role, company, and live SMTP-verified
+    work email address. Costs 3 credits when found; refunded automatically if none is found.
+parameters:
+  - name: url
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: LinkedIn profile URL
+    human_description:
+      en_US: Full LinkedIn profile URL (e.g. https://www.linkedin.com/in/username).
+    llm_description: Full LinkedIn profile URL such as https://www.linkedin.com/in/username.
+extra:
+  python:
+    source: tools/find_linkedin_email.py

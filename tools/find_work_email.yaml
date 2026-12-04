@@ -1,0 +1,42 @@
+identity:
+  name: find_work_email
+  author: founden-bot
+  label:
+    en_US: Find Work Email
+description:
+  human:
+    en_US: Find and SMTP-verify a person's professional work email from their name and company or domain.
+  llm: >-
+    Find and verify a person's professional work email address from their first name, last name,
+    and company name or domain. Costs 2 credits when an email is found; refunded automatically if none is found.
+parameters:
+  - name: firstname
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: First name
+    human_description:
+      en_US: Person's first name.
+    llm_description: The person's first name.
+  - name: lastname
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Last name
+    human_description:
+      en_US: Person's last name.
+    llm_description: The person's last name.
+  - name: company_or_domain
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Company or domain
+    human_description:
+      en_US: Company domain (preferred, e.g. stripe.com) or company name.
+    llm_description: Company domain (preferred, such as stripe.com) or company name.
+extra:
+  python:
+    source: tools/find_work_email.py

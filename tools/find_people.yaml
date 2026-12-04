@@ -1,0 +1,46 @@
+identity:
+  name: find_people
+  author: founden-bot
+  label:
+    en_US: Find People
+description:
+  human:
+    en_US: Search B2B professionals in plain English and return full profiles with optional SMTP-verified work emails.
+  llm: >-
+    Search a global B2B people database using a plain-English description (for example
+    "Heads of Growth at Series B SaaS companies in New York") and return full unmasked profiles
+    (name, title, company, website, location, LinkedIn URL) plus optional verified work emails.
+    Costs 1 credit per newly unlocked profile and 1 credit per verified work email found (refunded if none).
+parameters:
+  - name: query
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Search query
+    human_description:
+      en_US: Plain-English description of the professionals to find (role, company or industry, seniority, location).
+    llm_description: Plain-English description of the professionals to find, such as "VP of Engineering at fintech startups in London".
+  - name: count
+    type: number
+    required: false
+    form: form
+    default: 5
+    min: 1
+    max: 25
+    label:
+      en_US: Number of people
+    human_description:
+      en_US: How many full profiles to return (1 to 25, default 5). Each newly unlocked profile costs 1 credit.
+  - name: with_email
+    type: boolean
+    required: false
+    form: form
+    default: true
+    label:
+      en_US: Include verified work emails
+    human_description:
+      en_US: Also look up each person's live SMTP-verified work email (1 extra credit per email found; refunded if none).
+extra:
+  python:
+    source: tools/find_people.py
