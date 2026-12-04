@@ -3,7 +3,7 @@
 Give your Dify agents and workflows B2B people search, LinkedIn enrichment, and live SMTP-verified work email lookups via [PeopleSearch.im](https://peoplesearch.im).
 
 - **Independently benchmarked:** 92/100 accuracy on Datacircle (#1 among plain-English people search APIs).
-- **Pay-as-you-go:** 10 free credits on signup; credit packs from $5 with no subscription. Lookups that find nothing are refunded automatically.
+- **Pay-as-you-go:** 10 free credits on signup; credit packs from $5 with no subscription. Empty lookups use 0 credits.
 - **Source repository:** https://github.com/founden-bot/peoplesearch-dify-plugin
 - **Developer docs & API keys:** https://peoplesearch.im/developers
 
