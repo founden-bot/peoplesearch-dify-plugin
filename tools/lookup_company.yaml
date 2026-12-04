@@ -8,7 +8,7 @@ description:
     en_US: Retrieve structured firmographics (industry, size, website, headquarters) from a LinkedIn company URL.
   llm: >-
     Enrich a company from its LinkedIn company page URL and return structured firmographics
-    including name, website, industry, employee count, and headquarters. Costs 1 credit (refunded if not found).
+    including name, website, industry, employee count, and headquarters. Uses 1 credit (0 credits if not found).
 parameters:
   - name: url
     type: string
