@@ -10,7 +10,7 @@ description:
     Search a global B2B people database using a plain-English description (for example
     "Heads of Growth at Series B SaaS companies in New York") and return full unmasked profiles
     (name, title, company, website, location, LinkedIn URL) plus optional verified work emails.
-    Costs 1 credit per newly unlocked profile and 1 credit per verified work email found (refunded if none).
+    Uses 1 credit per newly unlocked profile and 1 credit per verified work email found (0 credits if none found).
 parameters:
   - name: query
     type: string
@@ -40,7 +40,7 @@ parameters:
     label:
       en_US: Include verified work emails
     human_description:
-      en_US: Also look up each person's live SMTP-verified work email (1 extra credit per email found; refunded if none).
+      en_US: Also look up each person's live SMTP-verified work email (1 extra credit per email found; 0 credits if none found).
 extra:
   python:
     source: tools/find_people.py
