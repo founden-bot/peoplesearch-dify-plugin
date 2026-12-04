@@ -8,7 +8,7 @@ description:
     en_US: Check whether an email address is deliverable before sending.
   llm: >-
     Verify an email address via live MX and SMTP checks to see whether it is deliverable,
-    undeliverable, risky, or unknown. Costs 1 credit (refunded if no verdict is returned).
+    undeliverable, risky, or unknown. Uses 1 credit (0 credits if no verdict is returned).
 parameters:
   - name: email
     type: string
