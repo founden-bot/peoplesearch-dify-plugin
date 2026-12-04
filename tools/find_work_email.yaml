@@ -8,7 +8,7 @@ description:
     en_US: Find and SMTP-verify a person's professional work email from their name and company or domain.
   llm: >-
     Find and verify a person's professional work email address from their first name, last name,
-    and company name or domain. Costs 2 credits when an email is found; refunded automatically if none is found.
+    and company name or domain. Uses 2 credits when an email is found; 0 credits if none is found.
 parameters:
   - name: firstname
     type: string
