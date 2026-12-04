@@ -8,7 +8,7 @@ description:
     en_US: Find a person's verified work email and current role from their LinkedIn profile URL.
   llm: >-
     Turn a LinkedIn profile URL into the person's current role, company, and live SMTP-verified
-    work email address. Costs 3 credits when found; refunded automatically if none is found.
+    work email address. Uses 3 credits when found; 0 credits if none is found.
 parameters:
   - name: url
     type: string
