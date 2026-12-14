@@ -1,0 +1,22 @@
+identity:
+  name: company_intel
+  author: founden-bot
+  label:
+    en_US: Company & Domain Intelligence (24/7)
+description:
+  human:
+    en_US: Pull live website contacts, tech stack, RDAP/WHOIS age, MX/SPF/DMARC mail provider, open ATS jobs, and legal directors for any domain (1 credit).
+  llm: Enrich any company domain live from public web, DNS, RDAP/WHOIS, and ATS feeds. Returns public emails, phones, social profiles, tech stack, domain age, mail provider/DMARC, and open jobs. Costs 1 credit (refunded if unreachable).
+parameters:
+  - name: domain
+    type: string
+    required: true
+    label:
+      en_US: Company Domain
+    human_description:
+      en_US: Company domain or website URL, e.g. stripe.com
+    llm_description: The company domain or website URL to analyze, e.g. stripe.com.
+    form: llm
+extra:
+  python:
+    source: tools/company_intel.py
