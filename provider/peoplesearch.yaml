@@ -21,6 +21,7 @@ credentials_for_provider:
       en_US: Create an API key at peoplesearch.im/developers#api-keys. New accounts include 10 free credits.
     url: https://peoplesearch.im/developers#api-keys
 tools:
+  - tools/company_intel.yaml
   - tools/find_people.yaml
   - tools/find_work_email.yaml
   - tools/find_linkedin_email.yaml
